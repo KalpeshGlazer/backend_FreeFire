@@ -1,0 +1,21 @@
+{
+  "name": "freefire-proxy",
+  "version": "1.0.0",
+  "description": "Backend proxy that exposes the Free Fire live match API to the frontend.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "proxy",
+    "freefire",
+    "livematch"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
